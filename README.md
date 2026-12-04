@@ -269,6 +269,8 @@ A arquitetura e um lote de treinamento foram testados em 2026. Um novo treinamen
 
 **Ano:** 2023.
 
+[Consultar o TCC completo no Repositório Institucional da UFERSA](https://repositorio.ufersa.edu.br/server/api/core/bitstreams/1426fba3-c79d-46da-9e50-ca361e1d8a00/content)
+
 ---
 
 <p align="center">
