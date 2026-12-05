@@ -105,21 +105,9 @@ O processamento das radiografias envolve:
 
 ## Arquitetura da rede neural
 
-```mermaid
-flowchart TD
-    A["Entrada: 64 x 64 x 3"];
-    B["Conv2D + BatchNorm + MaxPooling"];
-    C["Conv2D + BatchNorm + MaxPooling"];
-    D["Flatten: 6272"];
-    E["Dense: 128 + Dropout"];
-    F["Dense: 128 + Dropout"];
-    G["Dense: 1 + Sigmoid"];
-    A --> B --> C --> D --> E --> F --> G;
-    classDef destaque fill:#7952A3,stroke:#65458C,color:#ffffff;
-    classDef camada fill:#EDE5F7,stroke:#9674C2,color:#302340;
-    class A,G destaque;
-    class B,C,D,E,F camada;
-```
+<p align="center">
+  <img src="./assets/arquitetura_cnn.svg" width="100%" alt="Arquitetura da rede neural convolucional"/>
+</p>
 
 <p align="center">
   <b>829.985 parâmetros totais</b><br>

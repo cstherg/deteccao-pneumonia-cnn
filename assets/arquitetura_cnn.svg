@@ -1,0 +1,142 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#9674C2"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="420" rx="16" fill="#FAF8FD"/>
+
+  <g font-family="Arial, sans-serif" fill="#302340" text-anchor="middle">
+
+    <text x="600" y="37" font-size="25" font-weight="bold">Arquitetura da Rede Neural Convolucional</text>
+    <text x="600" y="61" font-size="15" fill="#75658A">Classificacao binaria de radiografias de torax</text>
+
+    <rect x="20" y="82" width="535" height="238" rx="12" fill="#F1EBF8" stroke="#D8C9EA"/>
+    <rect x="570" y="82" width="610" height="238" rx="12" fill="#F1EBF8" stroke="#D8C9EA"/>
+
+    <text x="287" y="108" font-size="17" font-weight="bold">Extracao de caracteristicas</text>
+    <text x="875" y="108" font-size="17" font-weight="bold">Classificacao</text>
+
+    <!-- Entrada RGB -->
+    <g stroke="#9674C2">
+      <rect x="42" y="132" width="78" height="90" rx="3" fill="#DCCBEC"/>
+      <rect x="49" y="139" width="78" height="90" rx="3" fill="#E5D9F3"/>
+      <rect x="56" y="146" width="78" height="90" rx="3" fill="#F4EDF9"/>
+      <path d="M69 146 V236 M82 146 V236 M95 146 V236 M108 146 V236 M121 146 V236
+               M56 161 H134 M56 176 H134 M56 191 H134 M56 206 H134 M56 221 H134"
+            opacity="0.4" fill="none"/>
+    </g>
+
+    <text x="90" y="263" font-size="16" font-weight="bold">Entrada RGB</text>
+    <text x="90" y="283" font-size="14">64 x 64 x 3</text>
+
+    <!-- Primeiro bloco convolucional -->
+    <g stroke="#9674C2" fill="#D8C6EB">
+      <rect x="202" y="144" width="70" height="75"/>
+      <rect x="211" y="150" width="70" height="75"/>
+      <rect x="220" y="156" width="70" height="75"/>
+      <rect x="229" y="162" width="70" height="75"/>
+    </g>
+
+    <text x="250" y="263" font-size="16" font-weight="bold">Bloco CNN 1</text>
+    <text x="250" y="283" font-size="14">31 x 31 x 32</text>
+    <text x="250" y="302" font-size="11">Conv2D + BN + Pooling</text>
+
+    <!-- Segundo bloco convolucional -->
+    <g stroke="#7952A3" fill="#BCA5D9">
+      <rect x="398" y="163" width="43" height="45"/>
+      <rect x="405" y="168" width="43" height="45"/>
+      <rect x="412" y="173" width="43" height="45"/>
+      <rect x="419" y="178" width="43" height="45"/>
+    </g>
+
+    <text x="430" y="263" font-size="16" font-weight="bold">Bloco CNN 2</text>
+    <text x="430" y="283" font-size="14">14 x 14 x 32</text>
+    <text x="430" y="302" font-size="11">Conv2D + BN + Pooling</text>
+
+    <!-- Flatten -->
+    <g fill="#BCA5D9" stroke="#9674C2">
+      <rect x="605" y="133" width="22" height="12"/>
+      <rect x="605" y="147" width="22" height="12"/>
+      <rect x="605" y="161" width="22" height="12"/>
+      <rect x="605" y="175" width="22" height="12"/>
+      <rect x="605" y="189" width="22" height="12"/>
+      <rect x="605" y="203" width="22" height="12"/>
+      <rect x="605" y="217" width="22" height="12"/>
+      <rect x="605" y="231" width="22" height="12"/>
+    </g>
+
+    <text x="616" y="263" font-size="16" font-weight="bold">Flatten</text>
+    <text x="616" y="283" font-size="14">6.272</text>
+
+    <!-- Camadas densas -->
+    <g stroke="#9674C2" stroke-width="0.7" opacity="0.45">
+      <path d="M747 140 L843 140 M747 140 L843 164 M747 140 L843 188 M747 140 L843 212 M747 140 L843 236"/>
+      <path d="M747 164 L843 140 M747 164 L843 164 M747 164 L843 188 M747 164 L843 212 M747 164 L843 236"/>
+      <path d="M747 188 L843 140 M747 188 L843 164 M747 188 L843 188 M747 188 L843 212 M747 188 L843 236"/>
+      <path d="M747 212 L843 140 M747 212 L843 164 M747 212 L843 188 M747 212 L843 212 M747 212 L843 236"/>
+      <path d="M747 236 L843 140 M747 236 L843 164 M747 236 L843 188 M747 236 L843 212 M747 236 L843 236"/>
+      <path d="M853 140 L956 188 M853 164 L956 188 M853 188 L956 188 M853 212 L956 188 M853 236 L956 188"/>
+    </g>
+
+    <g fill="#C9B4E5" stroke="#9674C2">
+      <circle cx="737" cy="140" r="10"/>
+      <circle cx="737" cy="164" r="10"/>
+      <circle cx="737" cy="188" r="10"/>
+      <circle cx="737" cy="212" r="10"/>
+      <circle cx="737" cy="236" r="10"/>
+
+      <circle cx="843" cy="140" r="10"/>
+      <circle cx="843" cy="164" r="10"/>
+      <circle cx="843" cy="188" r="10"/>
+      <circle cx="843" cy="212" r="10"/>
+      <circle cx="843" cy="236" r="10"/>
+    </g>
+
+    <text x="737" y="263" font-size="16" font-weight="bold">Dense 1</text>
+    <text x="737" y="283" font-size="14">128</text>
+    <text x="737" y="302" font-size="11">Dropout 20%</text>
+
+    <text x="843" y="263" font-size="16" font-weight="bold">Dense 2</text>
+    <text x="843" y="283" font-size="14">128</text>
+    <text x="843" y="302" font-size="11">Dropout 20%</text>
+
+    <!-- Saida -->
+    <circle cx="968" cy="188" r="13" fill="#7952A3"/>
+
+    <text x="968" y="263" font-size="16" font-weight="bold">Sigmoid</text>
+    <text x="968" y="283" font-size="14">1 neuronio</text>
+
+    <path d="M981 188 H1010 V156 H1034 M1010 188 V220 H1034"
+          stroke="#9674C2" stroke-width="2" fill="none"/>
+
+    <rect x="1035" y="135" width="125" height="42" rx="7" fill="#E5D9F3" stroke="#9674C2"/>
+    <rect x="1035" y="199" width="125" height="42" rx="7" fill="#7952A3"/>
+
+    <text x="1097" y="161" font-size="15" font-weight="bold">Normal</text>
+    <text x="1097" y="225" font-size="15" font-weight="bold" fill="#FFFFFF">Pneumonia</text>
+
+    <!-- Setas -->
+    <g stroke="#9674C2" stroke-width="2" fill="none" marker-end="url(#arrow)">
+      <path d="M145 188 H190"/>
+      <path d="M310 188 H385"/>
+      <path d="M475 188 H592"/>
+      <path d="M639 188 H718"/>
+    </g>
+
+    <!-- Informacoes tecnicas -->
+    <text x="240" y="355" font-size="23" font-weight="bold" fill="#7952A3">829.985</text>
+    <text x="240" y="377" font-size="14">Parametros totais</text>
+
+    <text x="600" y="355" font-size="23" font-weight="bold" fill="#7952A3">55</text>
+    <text x="600" y="377" font-size="14">Epocas reportadas no TCC</text>
+
+    <text x="960" y="355" font-size="23" font-weight="bold" fill="#7952A3">2</text>
+    <text x="960" y="377" font-size="14">Classes de saida</text>
+
+    <text x="600" y="405" font-size="11" fill="#75658A">Representacao esquematica - UFERSA | TCC 2023 - Revisao 2026</text>
+
+  </g>
+</svg>
