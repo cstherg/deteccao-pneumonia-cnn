@@ -84,6 +84,15 @@ Quantidades verificadas durante a revisão de 2026. O documento original registr
 
 A base de imagens não é distribuída neste repositório.
 
+### Referência da base de dados
+
+KERMANY, Daniel; ZHANG, Kang; GOLDBAUM, Michael.
+Labeled Optical Coherence Tomography (OCT) and Chest
+X-Ray Images for Classification. Mendeley Data, V2, 2018.
+
+- [Fonte original da base de dados](https://doi.org/10.17632/rscbjbr9sj.2)
+- [Licença CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 ## Metodologia
 
 O processamento das radiografias envolve:
@@ -130,6 +139,21 @@ flowchart TD
 | Função de perda | Binary Crossentropy |
 | Épocas no TCC original | 55 |
 | Limiar de classificação | 0,5 |
+
+### Modelo recuperado
+
+| Característica | Informação |
+| --- | --- |
+| Formato | HDF5 (.h5) |
+| Tamanho | 10,02 MB |
+| Keras no salvamento | 3.10.0 |
+| Backend | TensorFlow |
+| Keras na reavaliação | 3.8.0 |
+| TensorFlow na reavaliação | 2.16.2 |
+
+O modelo foi recuperado e executado com sucesso durante
+a revisão computacional de 2026, sem alteração dos pesos
+armazenados ou necessidade de um novo treinamento.
 
 ## Resultados experimentais
 
