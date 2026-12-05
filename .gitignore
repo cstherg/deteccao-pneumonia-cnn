@@ -54,3 +54,8 @@ Thumbs.db
 build/
 dist/
 *.egg-info/
+
+# Documentos e resultados mantidos localmente
+/docs/tcc_2023.pdf
+/original_2023/resultados.csv
+/resultados/previsoes_reavaliadas.csv

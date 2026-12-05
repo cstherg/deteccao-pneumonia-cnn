@@ -194,6 +194,19 @@ deteccao-pneumonia-cnn/
 | [classificacao.py](./src/classificacao.py) | Classificação individual de imagens |
 | [treinamento.py](./src/treinamento.py) | Construção e treinamento da CNN |
 
+## Histórico do projeto
+
+| Período | Desenvolvimento |
+| --- | --- |
+| 2023 | Desenvolvimento da pesquisa e conclusão do TCC |
+| 2026 | Recuperação do modelo, reorganização dos códigos e reavaliação |
+
+Os códigos históricos estão preservados no diretório
+`original_2023/`, mantendo suas características originais.
+
+As versões revisadas estão disponíveis no diretório `src/`
+e são recomendadas para a execução do projeto no ambiente atualizado.
+
 ## Instalação e execução
 
 Ambiente testado: Windows, Python 3.10 e TensorFlow 2.16.2, utilizando CPU.
@@ -268,6 +281,17 @@ A arquitetura e um lote de treinamento foram testados em 2026. Um novo treinamen
 **Curso:** Bacharelado em Ciência e Tecnologia.
 
 **Ano:** 2023.
+
+### Autoria e desenvolvimento
+
+A pesquisa, a implementação da rede neural convolucional e o
+treinamento do modelo foram desenvolvidos por Stheffany da Câmara
+Guilhermino, sob orientação acadêmica, durante o Bacharelado em
+Ciência e Tecnologia da UFERSA.
+
+Em 2026, o projeto foi revisitado para atualização do ambiente
+computacional, reorganização dos códigos, recuperação do modelo
+salvo e análise complementar do desempenho.
 
 [Consultar o TCC completo no Repositório Institucional da UFERSA](https://repositorio.ufersa.edu.br/server/api/core/bitstreams/1426fba3-c79d-46da-9e50-ca361e1d8a00/content)
 
