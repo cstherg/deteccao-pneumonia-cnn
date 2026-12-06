@@ -133,13 +133,12 @@ O processamento das radiografias envolve:
 | Característica | Informação |
 | --- | --- |
 | Formato | HDF5 (.h5) |
-| Tamanho | 10,02 MB |
-| Keras registrado no arquivo | 3.10.0 |
-| Backend | TensorFlow |
-| Keras na reavaliação | 3.8.0 |
-| TensorFlow na reavaliação | 2.16.2 |
+| Linguagem | Python 3.10 |
+| Framework | TensorFlow 2.16.2 |
+| API | Keras 3.8.0 |
 
-A avaliação de 2026 utilizou o modelo salvo, sem modificar os pesos armazenados.
+A avaliação experimental de 2026 foi realizada utilizando os pesos previamente treinados, sem um novo ciclo de treinamento.
+
 
 ## Resultados experimentais
 
