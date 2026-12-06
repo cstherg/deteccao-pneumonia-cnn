@@ -6,7 +6,7 @@
 
 <p align="center">
   Trabalho de Conclusão de Curso — UFERSA, 2023<br>
-  Revisão computacional — 2026
+  Stheffany da Câmara Guilhermino
 </p>
 
 <p align="center">
@@ -22,13 +22,13 @@
 
 ## Sobre o projeto
 
-Pesquisa desenvolvida no Bacharelado em Ciência e Tecnologia da Universidade Federal Rural do Semi-Árido (UFERSA), voltada à aplicação de redes neurais convolucionais na classificação de radiografias de tórax.
+Pesquisa desenvolvida como Trabalho de Conclusão de Curso do Bacharelado em Ciência e Tecnologia da Universidade Federal Rural do Semi-Árido (UFERSA), em 2023, com foco na aplicação de redes neurais convolucionais (CNNs) à classificação de radiografias de tórax.
 
-O modelo realiza uma classificação binária entre as categorias **Normal** e **Pneumonia**.
+A proposta consiste na classificação binária de imagens nas categorias **Normal** e **Pneumonia**, por meio de uma arquitetura convolucional implementada e treinada pela autora, sob orientação acadêmica.
 
-Em 2026, o projeto passou por uma revisão computacional, contemplando a recuperação do modelo salvo, a organização do código-fonte, a atualização das dependências e a revisão da metodologia de avaliação.
+Em 2026, o projeto foi revisitado para atualização do ambiente computacional, organização do código e ampliação da análise experimental.
 
-## Desempenho do modelo
+## Desempenho experimental
 
 <table align="center">
 <tr>
@@ -54,7 +54,7 @@ Em 2026, o projeto passou por uma revisão computacional, contemplando a recuper
 </table>
 
 <p align="center">
-  <sub>Resultados da reavaliação de 624 radiografias, sem novo treinamento.</sub>
+  <sub>Reavaliação de 2026: 624 radiografias, utilizando os pesos do modelo disponível.</sub>
 </p>
 
 ## Base de dados
@@ -80,9 +80,9 @@ Imagens de avaliação
 | Avaliação | 234 | 390 | 624 |
 | **Total** | **1.583** | **4.273** | **5.856** |
 
-Quantidades verificadas durante a revisão de 2026. O documento original registra uma imagem adicional no conjunto de treinamento.
+A tabela apresenta as quantidades verificadas na base disponível em 2026. O TCC registra 5.233 imagens de treinamento.
 
-A base de imagens não é distribuída neste repositório.
+As imagens não integram este repositório e podem ser obtidas na fonte indicada.
 
 ### Referência da base de dados
 
@@ -128,20 +128,18 @@ O processamento das radiografias envolve:
 | Épocas no TCC original | 55 |
 | Limiar de classificação | 0,5 |
 
-### Modelo recuperado
+### Ambiente e formato do modelo
 
 | Característica | Informação |
 | --- | --- |
 | Formato | HDF5 (.h5) |
 | Tamanho | 10,02 MB |
-| Keras no salvamento | 3.10.0 |
+| Keras registrado no arquivo | 3.10.0 |
 | Backend | TensorFlow |
 | Keras na reavaliação | 3.8.0 |
 | TensorFlow na reavaliação | 2.16.2 |
 
-O modelo foi recuperado e executado com sucesso durante
-a revisão computacional de 2026, sem alteração dos pesos
-armazenados ou necessidade de um novo treinamento.
+A avaliação de 2026 utilizou o modelo salvo, sem modificar os pesos armazenados.
 
 ## Resultados experimentais
 
@@ -173,20 +171,25 @@ Os valores completos estão disponíveis no arquivo [metricas.csv](./resultados/
 
 A saída sigmoid representa uma pontuação do modelo, não uma probabilidade clínica validada.
 
-### Revisão dos resultados históricos
+### Contexto dos resultados
 
-O TCC de 2023 reportou uma acurácia de 96,96%. Na revisão de 2026, o modelo recuperado apresentou acurácia de 83,65% nas 624 imagens avaliadas.
+O TCC de 2023 registrou acurácia de **96,96%**. Na reavaliação de 2026, o modelo disponível apresentou acurácia de **83,65%**, com análise complementar de precisão, sensibilidade, especificidade, F1-score e AUC-ROC.
 
-A revisão corrigiu um possível desalinhamento entre as previsões e as classes reais presente no código histórico.
+O procedimento atualizado mantém a ordem das imagens durante a avaliação (`shuffle=False`), para preservar a correspondência entre as previsões e as classes de referência.
 
-Não foi possível confirmar a origem exata da métrica de 2023. O arquivo recuperado apresenta data de modificação de junho de 2025, não sendo possível assegurar que seus pesos sejam idênticos aos do treinamento original.
+Os resultados são apresentados separadamente: o cálculo exato da métrica histórica não pôde ser reconstituído, e a equivalência dos pesos do arquivo disponível (modificado em junho de 2025) com os do treinamento de 2023 não foi confirmada. Por isso, as duas métricas não devem ser interpretadas como uma comparação direta de desempenho.
 
-As imagens avaliadas foram utilizadas na validação da pesquisa original. Portanto, esta reavaliação não constitui um teste independente.
+A reavaliação utiliza imagens empregadas na validação da pesquisa original e não constitui um teste independente.
 
 ## Estrutura do repositório
 
 ```text
 deteccao-pneumonia-cnn/
+├── assets/
+│   └── arquitetura_cnn.svg
+├── original_2023/
+│   ├── rede neurais.py
+│   └── untitled1.py
 ├── resultados/
 │   ├── curva_roc.png
 │   ├── matriz_confusao.png
@@ -210,18 +213,21 @@ deteccao-pneumonia-cnn/
 
 | Período | Desenvolvimento |
 | --- | --- |
-| 2023 | Desenvolvimento da pesquisa e conclusão do TCC |
-| 2026 | Recuperação do modelo, reorganização dos códigos e reavaliação |
+| 2023 | Desenvolvimento da pesquisa, implementação e treinamento da CNN e conclusão do TCC. |
+| 2026 | Atualização do ambiente computacional, organização do repositório e ampliação da avaliação experimental. |
 
-Os códigos históricos estão preservados no diretório
-`original_2023/`, mantendo suas características originais.
-
-As versões revisadas estão disponíveis no diretório `src/`
-e são recomendadas para a execução do projeto no ambiente atualizado.
+O diretório `original_2023/` reúne os arquivos históricos da pesquisa. A implementação revisada em `src/` é recomendada para execução no ambiente atualizado.
 
 ## Instalação e execução
 
-Ambiente testado: Windows, Python 3.10 e TensorFlow 2.16.2, utilizando CPU.
+Ambiente de execução testado: Windows, Python 3.10, TensorFlow 2.16.2 e Keras 3.8.0, utilizando CPU. Execute os comandos a partir da pasta raiz do repositório, em um terminal com Conda disponível.
+
+### Obtenção do código
+
+```bash
+git clone https://github.com/cstherg/deteccao-pneumonia-cnn.git
+cd deteccao-pneumonia-cnn
+```
 
 ### Configuração do ambiente
 
@@ -233,7 +239,7 @@ python -m pip install -r requirements.txt
 
 ### Organização dos dados
 
-Baixe as radiografias na fonte original e organize os arquivos localmente:
+Baixe a base [Chest X-Ray Images (Pneumonia)](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia) e organize as imagens localmente conforme a estrutura abaixo. Se a pasta de treinamento se chamar `train/` na distribuição baixada, utilize o nome `training/` nesta estrutura:
 
 ```text
 dados/
@@ -245,9 +251,23 @@ dados/
     └── PNEUMONIA/
 ```
 
-Os scripts de avaliação e classificação requerem o modelo salvo em `modelos/my_model.h5`.
+### Verificação da arquitetura
 
-O modelo recuperado permanece armazenado localmente enquanto suas permissões de distribuição são verificadas.
+```bash
+python src/treinamento.py --verificar
+```
+
+### Treinamento da rede neural
+
+```bash
+python src/treinamento.py --epocas 55
+```
+
+Na revisão de 2026, foram testadas a construção da arquitetura e a execução de um lote de treinamento, sem executar um novo ciclo completo.
+
+### Disponibilidade do modelo
+
+Os pesos utilizados na reavaliação não são distribuídos neste repositório. Para executar os scripts de avaliação e classificação, utilize um modelo compatível salvo em `modelos/my_model.h5`, que pode ser obtido por meio de um novo treinamento com o código disponibilizado. Os resultados de um novo treinamento podem diferir dos apresentados neste documento.
 
 ### Avaliação do modelo salvo
 
@@ -261,32 +281,18 @@ python src/avaliacao.py
 python src/classificacao.py "caminho/imagem.jpeg"
 ```
 
-### Verificação da arquitetura
+## Perspectivas de pesquisa e limitações
 
-```bash
-python src/treinamento.py --verificar
-```
-
-### Novo treinamento
-
-```bash
-python src/treinamento.py --epocas 55
-```
-
-A arquitetura e um lote de treinamento foram testados em 2026. Um novo treinamento completo ainda não foi realizado.
-
-## Limitações e trabalhos futuros
-
-- Avaliação com bases de dados independentes.
+- Avaliação da capacidade de generalização em bases de dados independentes.
 - Investigação de estratégias para melhorar a especificidade.
 - Comparação com outras arquiteturas de aprendizado profundo.
-- Aplicação de técnicas de interpretabilidade, como Grad-CAM.
+- Exploração de técnicas de interpretabilidade, como Grad-CAM.
 
 ## Documentação acadêmica
 
 **Título original:** A utilização de redes neurais convolucionais para a identificação de doenças respiratórias em radiografias de tórax.
 
-**Autora:** Stheffany da Câmara Guilhermino.
+**Autora do TCC:** Stheffany da Câmara Guilhermino.
 
 **Instituição:** Universidade Federal Rural do Semi-Árido — UFERSA.
 
@@ -296,14 +302,7 @@ A arquitetura e um lote de treinamento foram testados em 2026. Um novo treinamen
 
 ### Autoria e desenvolvimento
 
-A pesquisa, a implementação da rede neural convolucional e o
-treinamento do modelo foram desenvolvidos por Stheffany da Câmara
-Guilhermino, sob orientação acadêmica, durante o Bacharelado em
-Ciência e Tecnologia da UFERSA.
-
-Em 2026, o projeto foi revisitado para atualização do ambiente
-computacional, reorganização dos códigos, recuperação do modelo
-salvo e análise complementar do desempenho.
+A implementação da CNN, o treinamento do modelo e a análise experimental da pesquisa original foram realizados por Stheffany da Câmara Guilhermino, sob orientação acadêmica. O artigo que integra o TCC também credita Paulo César Linhares da Silva e Suene Campos Duarte como autores.
 
 [Consultar o TCC completo no Repositório Institucional da UFERSA](https://repositorio.ufersa.edu.br/server/api/core/bitstreams/1426fba3-c79d-46da-9e50-ca361e1d8a00/content)
 
