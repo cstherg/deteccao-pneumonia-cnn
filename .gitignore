@@ -36,9 +36,6 @@ env/
 *.ckpt.*
 saved_model/
 
-# Permitir o modelo original
-!/modelos/my_model.h5
-
 # Novos experimentos locais
 /resultados/treinamentos/
 
