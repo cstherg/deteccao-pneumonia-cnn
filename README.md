@@ -198,6 +198,7 @@ deteccao-pneumonia-cnn/
 │   ├── classificacao.py
 │   └── treinamento.py
 ├── .gitignore
+├── LICENSE
 ├── requirements.txt
 └── README.md
 ```
@@ -304,6 +305,12 @@ python src/classificacao.py "caminho/imagem.jpeg"
 A implementação da CNN, o treinamento do modelo e a análise experimental da pesquisa original foram realizados por Stheffany da Câmara Guilhermino, sob orientação acadêmica. O artigo que integra o TCC também credita Paulo César Linhares da Silva e Suene Campos Duarte como autores.
 
 [Consultar o TCC completo no Repositório Institucional da UFERSA](https://repositorio.ufersa.edu.br/server/api/core/bitstreams/1426fba3-c79d-46da-9e50-ca361e1d8a00/content)
+
+## Direitos autorais
+
+**Copyright © 2023–2026 Stheffany da Câmara Guilhermino. Todos os direitos reservados.**
+
+O código e os materiais originais são disponibilizados para apresentação acadêmica, científica e profissional, sem licença geral de reutilização. Consulte o [aviso de direitos autorais](./LICENSE). Materiais de terceiros permanecem sujeitos às suas respectivas licenças.
 
 ---
 
