@@ -187,8 +187,7 @@ deteccao-pneumonia-cnn/
 ├── assets/
 │   └── arquitetura_cnn.svg
 ├── original_2023/
-│   ├── rede neurais.py
-│   └── untitled1.py
+│   └── cnn_original.py
 ├── resultados/
 │   ├── curva_roc.png
 │   ├── matriz_confusao.png
@@ -216,7 +215,7 @@ deteccao-pneumonia-cnn/
 | 2023 | Desenvolvimento da pesquisa, implementação e treinamento da CNN e conclusão do TCC. |
 | 2026 | Atualização do ambiente computacional, organização do repositório e ampliação da avaliação experimental. |
 
-O diretório `original_2023/` reúne os arquivos históricos da pesquisa. A implementação revisada em `src/` é recomendada para execução no ambiente atualizado.
+O diretório `original_2023/` preserva o código histórico da pesquisa em [cnn_original.py](./original_2023/cnn_original.py), anteriormente denominado `rede neurais.py`. A implementação revisada em `src/` é recomendada para execução no ambiente atualizado.
 
 ## Instalação e execução
 
