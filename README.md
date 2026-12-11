@@ -74,11 +74,36 @@ Imagens de avaliação
 </tr>
 </table>
 
-| Conjunto | Normal | Pneumonia | Total |
-| --- | ---: | ---: | ---: |
-| Treinamento | 1.349 | 3.883 | 5.232 |
-| Avaliação | 234 | 390 | 624 |
-| **Total** | **1.583** | **4.273** | **5.856** |
+<table align="center">
+<thead>
+<tr>
+<th align="center">Conjunto</th>
+<th align="center">Normal</th>
+<th align="center">Pneumonia</th>
+<th align="center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Treinamento</td>
+<td align="right">1.349</td>
+<td align="right">3.883</td>
+<td align="right">5.232</td>
+</tr>
+<tr>
+<td align="left">Avaliação</td>
+<td align="right">234</td>
+<td align="right">390</td>
+<td align="right">624</td>
+</tr>
+<tr>
+<td align="left"><strong>Total</strong></td>
+<td align="right"><strong>1.583</strong></td>
+<td align="right"><strong>4.273</strong></td>
+<td align="right"><strong>5.856</strong></td>
+</tr>
+</tbody>
+</table>
 
 A tabela apresenta as quantidades verificadas na base disponível em 2026. O TCC registra 5.233 imagens de treinamento.
 
@@ -114,28 +139,89 @@ O processamento das radiografias envolve:
   829.857 treináveis · 128 não treináveis
 </p>
 
-| Configuração | Valor |
-| --- | --- |
-| Camadas convolucionais | 2 |
-| Filtros por camada | 32 |
-| Kernel | 3 × 3 |
-| MaxPooling | 2 × 2 |
-| Camadas densas | 128, 128 e 1 |
-| Dropout | 20% |
-| Ativação | ReLU e Sigmoid |
-| Otimizador | Adam |
-| Função de perda | Binary Crossentropy |
-| Épocas no TCC original | 55 |
-| Limiar de classificação | 0,5 |
+<table align="center">
+<thead>
+<tr>
+<th align="center">Configuração</th>
+<th align="center">Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Camadas convolucionais</td>
+<td align="left">2</td>
+</tr>
+<tr>
+<td align="left">Filtros por camada</td>
+<td align="left">32</td>
+</tr>
+<tr>
+<td align="left">Kernel</td>
+<td align="left">3 × 3</td>
+</tr>
+<tr>
+<td align="left">MaxPooling</td>
+<td align="left">2 × 2</td>
+</tr>
+<tr>
+<td align="left">Camadas densas</td>
+<td align="left">128, 128 e 1</td>
+</tr>
+<tr>
+<td align="left">Dropout</td>
+<td align="left">20%</td>
+</tr>
+<tr>
+<td align="left">Ativação</td>
+<td align="left">ReLU e Sigmoid</td>
+</tr>
+<tr>
+<td align="left">Otimizador</td>
+<td align="left">Adam</td>
+</tr>
+<tr>
+<td align="left">Função de perda</td>
+<td align="left">Binary Crossentropy</td>
+</tr>
+<tr>
+<td align="left">Épocas no TCC original</td>
+<td align="left">55</td>
+</tr>
+<tr>
+<td align="left">Limiar de classificação</td>
+<td align="left">0,5</td>
+</tr>
+</tbody>
+</table>
 
 ### Ambiente e formato do modelo
 
-| Característica | Informação |
-| --- | --- |
-| Formato | HDF5 (.h5) |
-| Linguagem | Python 3.10 |
-| Framework | TensorFlow 2.16.2 |
-| API | Keras 3.8.0 |
+<table align="center">
+<thead>
+<tr>
+<th align="center">Característica</th>
+<th align="center">Informação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Formato</td>
+<td align="left">HDF5 (.h5)</td>
+</tr>
+<tr>
+<td align="left">Linguagem</td>
+<td align="left">Python 3.10</td>
+</tr>
+<tr>
+<td align="left">Framework</td>
+<td align="left">TensorFlow 2.16.2</td>
+</tr>
+<tr>
+<td align="left">API</td>
+<td align="left">Keras 3.8.0</td>
+</tr>
+</tbody>
+</table>
 
 A avaliação experimental de 2026 foi realizada utilizando os pesos previamente treinados, sem um novo ciclo de treinamento.
 
@@ -144,29 +230,83 @@ A avaliação experimental de 2026 foi realizada utilizando os pesos previamente
 
 ### Matriz de confusão e curva ROC
 
-| Matriz de confusão | Curva ROC |
-| :---: | :---: |
-| ![Matriz de confusão](./resultados/matriz_confusao.png) | ![Curva ROC](./resultados/curva_roc.png) |
+<table align="center">
+<thead>
+<tr>
+<th align="center">Matriz de confusão</th>
+<th align="center">Curva ROC</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><a href="./resultados/matriz_confusao.png"><img src="./resultados/matriz_confusao.png" alt="Matriz de confusão"/></a></td>
+<td align="center"><a href="./resultados/curva_roc.png"><img src="./resultados/curva_roc.png" alt="Curva ROC"/></a></td>
+</tr>
+</tbody>
+</table>
 
 O modelo classificou corretamente **522 das 624 radiografias** avaliadas.
 
-| Métrica | Resultado |
-| --- | ---: |
-| Acurácia | 83,65% |
-| Precisão — Pneumonia | 83,64% |
-| Sensibilidade | 91,79% |
-| Especificidade | 70,09% |
-| F1-score — Pneumonia | 87,53% |
-| AUC-ROC | 0,9013 |
+<table align="center">
+<thead>
+<tr>
+<th align="center">Métrica</th>
+<th align="center">Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Acurácia</td>
+<td align="right">83,65%</td>
+</tr>
+<tr>
+<td align="left">Precisão — Pneumonia</td>
+<td align="right">83,64%</td>
+</tr>
+<tr>
+<td align="left">Sensibilidade</td>
+<td align="right">91,79%</td>
+</tr>
+<tr>
+<td align="left">Especificidade</td>
+<td align="right">70,09%</td>
+</tr>
+<tr>
+<td align="left">F1-score — Pneumonia</td>
+<td align="right">87,53%</td>
+</tr>
+<tr>
+<td align="left">AUC-ROC</td>
+<td align="right">0,9013</td>
+</tr>
+</tbody>
+</table>
 
 Os valores completos estão disponíveis no arquivo [metricas.csv](./resultados/metricas.csv).
 
 ### Classificação individual
 
-| Classe real | Classe prevista | Saída sigmoid |
-| --- | --- | ---: |
-| Normal | Normal | 0,0942 |
-| Pneumonia | Pneumonia | 0,9485 |
+<table align="center">
+<thead>
+<tr>
+<th align="center">Classe real</th>
+<th align="center">Classe prevista</th>
+<th align="center">Saída sigmoid</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Normal</td>
+<td align="left">Normal</td>
+<td align="right">0,0942</td>
+</tr>
+<tr>
+<td align="left">Pneumonia</td>
+<td align="left">Pneumonia</td>
+<td align="right">0,9485</td>
+</tr>
+</tbody>
+</table>
 
 A saída sigmoid representa uma pontuação do modelo, não uma probabilidade clínica validada.
 
@@ -202,18 +342,49 @@ deteccao-pneumonia-cnn/
 └── README.md
 ```
 
-| Arquivo | Funcionalidade |
-| --- | --- |
-| [avaliacao.py](./src/avaliacao.py) | Avaliação do modelo e geração das métricas |
-| [classificacao.py](./src/classificacao.py) | Classificação individual de imagens |
-| [treinamento.py](./src/treinamento.py) | Construção e treinamento da CNN |
+<table align="center">
+<thead>
+<tr>
+<th align="center">Arquivo</th>
+<th align="center">Funcionalidade</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><a href="./src/avaliacao.py">avaliacao.py</a></td>
+<td align="left">Avaliação do modelo e geração das métricas</td>
+</tr>
+<tr>
+<td align="left"><a href="./src/classificacao.py">classificacao.py</a></td>
+<td align="left">Classificação individual de imagens</td>
+</tr>
+<tr>
+<td align="left"><a href="./src/treinamento.py">treinamento.py</a></td>
+<td align="left">Construção e treinamento da CNN</td>
+</tr>
+</tbody>
+</table>
 
 ## Histórico do projeto
 
-| Período | Desenvolvimento |
-| --- | --- |
-| 2023 | Desenvolvimento da pesquisa, implementação e treinamento da CNN e conclusão do TCC. |
-| 2026 | Atualização do ambiente computacional, organização do repositório e ampliação da avaliação experimental. |
+<table align="center">
+<thead>
+<tr>
+<th align="center">Período</th>
+<th align="center">Desenvolvimento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">2023</td>
+<td align="left">Desenvolvimento da pesquisa, implementação e treinamento da CNN e conclusão do TCC.</td>
+</tr>
+<tr>
+<td align="left">2026</td>
+<td align="left">Atualização do ambiente computacional, organização do repositório e ampliação da avaliação experimental.</td>
+</tr>
+</tbody>
+</table>
 
 O diretório `original_2023/` preserva o código histórico da pesquisa em [cnn_original.py](./original_2023/cnn_original.py), anteriormente denominado `rede neurais.py`. A implementação revisada em `src/` é recomendada para execução no ambiente atualizado.
 
